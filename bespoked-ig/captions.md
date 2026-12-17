@@ -154,7 +154,34 @@ The frame is custom-drawn Reynolds 853 steel, handmade in England, with a 64° h
 #stokedforbespoked #mtb #enduro #steelbikes
 ```
 
-## Thu 17 Dec (19:00 UK): KOM Xeno hubs on Sturdy Cycles titanium gravel bike, London 2026 (moved up from Fri 18 Dec)
+## Thu 17 Dec (11:40 UK): Osaka 2027: we're coming back (went out in place of KOM, which moved to Sun 20 Dec)
+
+```
+OSAKA, WE’RE COMING BACK! 🇯🇵
+
+After an incredible first show in Japan, we’re returning to @glionmuseum in 2027 with more space, more makers and even more to look forward to.
+
+29–31 October 2027
+G LION Museum, Osaka
+
+Exhibitor applications open 4 January.
+—
+2027年、BESPOKEDが大阪に帰ってきます！🇯🇵
+
+日本初開催となった今年の盛況を受け、2027年はG LION MUSEUMの展示エリアを拡大。さらに多くの作り手を迎え、より充実したプログラムを予定しています。
+
+2027年10月29日〜31日
+G LION MUSEUM（大阪）
+
+出展申込受付は1月4日（月）より開始いたします。
+
+📍BESPOKED Osaka 2026
+📷 @dear_susan_ 
+
+#stokedforbespoked #custombikes #handmadebikeshow #bespokedjapan
+```
+
+## Sun 20 Dec (19:00 UK): KOM Xeno hubs on Sturdy Cycles titanium gravel bike, London 2026 (moved from Thu 17 Dec)
 
 ```
 Most hubs do their work on the drive side. KOM moved it to the other end.
@@ -167,21 +194,3 @@ At BESPOKED London 2026, KOM showed the hubs on a one-off titanium gravel bike f
 
 #stokedforbespoked #handmadebicycle #titanium #bikeparts
 ```
-
-## Mon 21 Dec (19:00 UK): Starfish Bicycles: Solaster prototype, Best in Show, Dresden 2026 (back in, images from Adam 17 Dec)
-
-```
-Soft bikes for soft people. The self-declared "Pinkest Bike in Show" took Best in Show at BESPOKED Dresden 2026.
-
-@starfishbicycles
-Tore Juncher Jørgensen builds Starfish bikes in South Funen, Denmark. This is a prototype of the Solaster, his semi-custom randonneur: geometry fixed like a stock model, each frame fitted to its rider. This one, a larger size, was built for Mikkel, who'll commute on it too.
-
-Reynolds 631 and 725 steel. Waterjet-cut stainless dropouts with a heart cut through them, the heart again on the chainring guard to keep trousers clean, and dynamo wiring run inside the frame. Low trail, a 65 mm rake, and room for 55 mm tyres on 650B, or 48 mm with fenders.
-
-Best in Show was handed over by Tom Becker of Meerglas, last year's winner. The head badge placed third in Best Head Badge too.
-
-📷 @adamgassonphoto
-
-#stokedforbespoked #handmadebicycle #custombikes #randonneur
-```
-
