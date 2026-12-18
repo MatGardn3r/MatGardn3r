@@ -17,7 +17,7 @@ Instagram content and scheduling for BESPOKED (@bespoked.cc), the handmade bicyc
 - `captions.md`: every caption written so far, by date.
 
 ### Rules (agreed with the client)
-- **5 posts a week** from 18 Dec: Sun, Mon, Tue (reel), Wed, Fri (reel). No Thu or Sat.
+- **5 posts a week**, Fri to Tue (Rosie, 18 Dec): Fri (reel), Sat, Sun, Mon, Tue (reel). No Wed or Thu.
 - **All posts 19:00 UK.** Mathew works from Bali (UTC+8): that's 03:00 the next day his time. Followers most active 19:00 to 22:00 UK, Sun to Tue strongest. Rosie: Tue PM and Fri PM best for reels.
 - **No repeats** of anything posted in 2026 unless it's exceptional. Check against the account history before scheduling (Huettel was nearly double-posted). Best source: Meta Business Suite content export.
 - **Reels go past Petor first.** His top picks go in Friday slots.
